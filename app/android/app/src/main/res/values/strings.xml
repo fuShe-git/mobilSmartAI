@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AI 操作向导</string>
+    <string name="accessibility_description">读取当前界面元素，用于在屏幕上高亮提示下一步操作。本服务不会自动点击任何按钮。</string>
+    <string name="notification_channel_name">指引服务</string>
+    <string name="notification_title">AI 操作指引运行中</string>
+    <string name="notification_text">正在根据屏幕内容提示你下一步操作</string>
+    <string name="notification_stop">停止指引</string>
+</resources>
